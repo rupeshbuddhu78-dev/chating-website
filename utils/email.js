@@ -22,7 +22,7 @@ async function sendMail({ to, subject, html, text }) {
     return { skipped: true };
   }
   return t.sendMail({
-    from: process.env.SMTP_FROM || 'QuickTalk <no-reply@livegirlschat.online>',
+    from: process.env.SMTP_FROM,
     to,
     subject,
     html,

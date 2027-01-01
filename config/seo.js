@@ -2,7 +2,7 @@
  * Centralized SEO metadata per route.
  * Used by pagesController + layouts to render proper <head> tags.
  */
-const BASE_URL = process.env.BASE_URL || 'https://livegirlschat.online';
+const BASE_URL = process.env.BASE_URL;
 const SITE_NAME = 'QuickTalk';
 const DEFAULT_IMAGE = BASE_URL + '/images/og-image.svg';
 

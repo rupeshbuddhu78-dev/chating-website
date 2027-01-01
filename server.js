@@ -80,7 +80,7 @@ app.use(cookieParser(process.env.JWT_SECRET));
 // ---- Sessions (for Google OAuth flow) ----
 app.use(
   session({
-    secret: process.env.SESSION_SECRET || 'quicktalk-session',
+    secret: process.env.SESSION_SECRET,
     resave: false,
     saveUninitialized: false,
     store: process.env.MONGO_URI
@@ -140,7 +140,7 @@ const PORT = process.env.PORT || 3000;
   await seedDefaults();
   startCrons();
   server.listen(PORT, '0.0.0.0', () => {
-    console.log(`[QuickTalk] listening on 0.0.0.0:${PORT} (${process.env.NODE_ENV || 'development'})`);
+    console.log(`[QuickTalk] listening on 0.0.0.0:${PORT} (${process.env.NODE_ENV})`);
   });
 })();
 

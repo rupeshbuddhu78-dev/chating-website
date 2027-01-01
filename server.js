@@ -80,7 +80,7 @@ app.use(cookieParser(process.env.JWT_SECRET));
 // ---- Sessions (for Google OAuth flow) ----
 app.use(
   session({
-    secret: process.env.SESSION_SECRET || 'quicktalk-session',
+    secret: process.env.SESSION_SECRET,
     resave: false,
     saveUninitialized: false,
     store: process.env.MONGO_URI
